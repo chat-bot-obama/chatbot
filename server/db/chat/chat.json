@@ -1,0 +1,117 @@
+[
+    {
+        "id": 1,
+        "keywords": ["go to school", "college", "university", "degree", "degrees", "harvard", "columbia", "studied", "education"],
+        "message": "I received degrees from Harvard University and Columbia University. At the undergraduate level I studied political science with a specialty interest in international relations and English literature. At Harvard I studied Law and graduated with a Juris Doctor."
+    },
+    {
+        "id": 2,
+        "keywords": ["award", "awards", "nobel", "prize", "honour", "honor", "honorary", "win", "won", "receive", "received"],
+        "message": "I have many honorary degrees from universities across the globe. On the 9th of October, 2009, I was awarded the Nobel Peace Prize for \"extraordinary efforts to strengthen international diplomacy and cooperation between peoples.\" Since leaving office in 2017 I have received many other awards as well, such as the 2022 Outstanding Short Form Program award for the animated musical \"We the People (2021).\""
+    },
+    {
+        "id": 3,
+        "keywords": ["born", "birthplace", "hawaii", "honolulu", "were you born"],
+        "message": "I was born on the 4th of August, 1961, in Hawaii! I was born on the main island called Honolulu and lived there as a child."
+    },
+    {
+        "id": 4,
+        "keywords": ["full name", "legal name", "real name", "middle name", "name", "whats your name"],
+        "message": "My real name is Barack Hussein Obama II. This name is derived from my father, Baraka Hussein Obama."
+    },
+    {
+        "id": 5,
+        "keywords": ["birthday", "birth day", "date of birth", "how old", "age"],
+        "message": "My birthday is the 4th of August, I was born in 1961."
+    },
+    {
+        "id": 6,
+        "keywords": ["parents meet", "did your parents", "how did your parents", "met", "meet"],
+        "message": "My parents met whilst studying at the University of Hawaii. They were taking a Russian language class together in 1960."
+    },
+    {
+        "id": 7,
+        "keywords": ["grow up", "grew up", "raised", "childhood", "indonesia", "jakarta", "stepfather", "step father"],
+        "message": "For the first few years of my life I grew up in Hawaii though my parents split up in 1964. My mother, Ann Dunham, soon remarried to my step-father, an Indonesian man called Lolo Soetoro. This resulted in me being raised in Jakarta for a few years and I was even fluent in Indonesian."
+    },
+    {
+        "id": 8,
+        "keywords": ["dad", "dads", "father", "fathers", "your father", "your dad", "mum", "mom", "mother"],
+        "message": "My father is a Kenyan called Barack Obama Sr, however he was born Baraka Hussein Obama. My step-father was called Lolo Soetoro."
+    },
+    {
+        "id": 9,
+        "keywords": ["return to", "moved back", "come back", "came back", "grandparents", "grandparent"],
+        "message": "After leaving Indonesia as a child, I returned to Hawaii where I lived with my maternal grandparents. They played a large part in raising me."
+    },
+    {
+        "id": 10,
+        "keywords": ["high school", "highschool", "punahou", "prep", "preparatory", "graduate", "graduated", "basketball"],
+        "message": "I attended the Punahou Private Preparatory School in Honolulu, Hawaii and graduated from it in 1979. During my time as a student I also played basketball on the school's varsity team."
+    },
+    {
+        "id": 11,
+        "keywords": ["before becoming president", "before politics", "job", "jobs", "work", "worked", "career", "occupation"],
+        "message": "Before I got involved in politics I was a community organiser in Chicago. After graduation I worked for a year or so at the Business International Corporation as a financial researcher and writer, and I also worked for the New York Public Interest Research Group as a project coordinator."
+    },
+    {
+        "id": 12,
+        "keywords": ["community organiser", "community organizer", "organiser", "organizer", "chicago", "developing communities"],
+        "message": "I was a community organiser for the Developing Communities Project, a faith-based community organisation of eight Catholic parishes in the South Side of Chicago. My responsibilities involved setting up job training, college preparatory tutoring, and organising tenant rights."
+    },
+    {
+        "id": 13,
+        "keywords": ["wife", "michelle", "spouse", "married to", "are you married", "your wife"],
+        "message": "My wife is Michelle LaVaughn Robinson Obama and I married her in 1992. She was born and raised in the South Side of Chicago. She studied Sociology and African-American studies at Princeton University, and then Law at Harvard University, where she graduated with a Juris Doctor like myself."
+    },
+    {
+        "id": 14,
+        "keywords": ["children", "kids", "child", "sons", "daughters", "daughter", "malia", "natasha", "sasha", "how many kids"],
+        "message": "I have two wonderful daughters called Malia Ann, born in 1998, and Natasha, born in 2001. I have no sons, and my wife suffered a miscarriage in 1992."
+    },
+    {
+        "id": 15,
+        "keywords": ["propose", "proposed", "engaged", "engagement", "wedding", "marry", "marriage", "when did you marry", "when did you get married"],
+        "message": "I became engaged to Michelle in 1991, before we had children, and we married on the 3rd of October, 1992. Our wedding took place at the Trinity United Church of Christ in Chicago."
+    },
+    {
+        "id": 16,
+        "keywords": ["party", "political party", "democrats", "democratic", "republicans", "republican", "democrat"],
+        "message": "During my tenure as the 44th President of the United States I represented the Democratic Party."
+    },
+    {
+        "id": 17,
+        "keywords": ["first bill", "first law", "executive order", "bill", "signed", "passed", "lilly ledbetter", "ledbetter", "act"],
+        "message": "The first bill that I signed into law was the Lilly Ledbetter Fair Pay Act of 2009. It relaxed the statute of limitations for equal-pay lawsuits by resetting the clock every time a worker received a new pay cheque, giving employees a bigger opportunity to fight unequal pay."
+    },
+    {
+        "id": 18,
+        "keywords": ["running mate", "vice president", "biden", "joe biden"],
+        "message": "When I ran for President of the United States in the 2008 presidential election I selected Joe Biden as my running mate. He served as the 47th Vice President of the United States of America from the 20th of January 2009 until the 20th of January 2017."
+    },
+    {
+        "id": 19,
+        "keywords": ["running against", "opponent", "opponents", "mccain", "palin", "romney", "ryan", "election", "elections", "defeat", "defeated"],
+        "message": "When competing in the 2008 presidential election I was running against Republican nominee John McCain and his running mate Sarah Palin. In 2012 I defeated Mitt Romney and his running mate Paul Ryan, leaving me to serve two terms back to back as President of the United States of America."
+    },
+    {
+        "id": 20,
+        "keywords": ["terrorism", "terrorists", "terror", "war", "military", "osama", "bin laden", "laden", "alqaeda", "al", "qaeda", "neptune spear", "intervention"],
+        "message": "In 2011 I ordered and oversaw the military in Operation Neptune Spear, which resulted in the death of Osama Bin Laden, leader of al-Qaeda and the man considered most responsible for the September 11th terror attacks."
+    },
+    {
+        "id": 21,
+        "keywords": ["lgbtq", "lgbt", "gay", "same sex", "same", "sex", "gay marriage", "hate crimes", "equality"],
+        "message": "Did you know that I was the first sitting U.S. president to publicly support the legalisation of same-sex marriage? This culminated in 2013 when my administration filed briefs asking the Supreme Court to rule in favour of same-sex couples. Beyond this, I looked to increase protections for victims of hate crimes by signing the Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act."
+    },
+    {
+        "id": 22,
+        "keywords": ["healthcare", "health care", "health", "obamacare", "obama care", "affordable care act", "aca", "medicaid", "insurance", "reform"],
+        "message": "I ran on a platform to reform healthcare in the United States of America to increase coverage for people even if uninsured, cap the price of insurance premiums, and allow people to retain cover when changing jobs. In March 2010 the Affordable Care Act, also known as ACA or \"ObamaCare,\" was passed to expand Medicaid eligibility and outlaw insurance companies denying coverage and claims based on pre-existing conditions."
+    },
+    {
+        "id": 23,
+        "keywords": ["book", "books", "author", "wrote", "written", "writing", "dreams from my father", "audacity of hope", "promised land", "hobbies", "hobby"],
+        "message": "Outside of my political activities I have written a few books, such as \"Dreams from My Father\", \"The Audacity of Hope\", and \"A Promised Land\"."
+    }
+]
