@@ -23,6 +23,9 @@ export default function ChatBot() {
     }
     
     function handleSend() {
+        const text = userInput.trim();
+        if (!text) return;
+
         setMessages((i) => [...i, { from: "user", text: userInput}]);
 
         fetch("/api/chat", {
