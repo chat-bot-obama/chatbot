@@ -2,7 +2,7 @@ import chat from "../../db/chat/chat.json" with { type: "json" };
 import { normalizer } from "./normalize.js";
 
 const NoAnswerFound = "I couldn't find a question that matched that, sorry! Could you try asking me something else?"
-const minimumScore = 2;
+const minimumScore = 1;
 
 const entries = chat.map((entry) => ({
     ...entry,
@@ -26,7 +26,7 @@ export function answer(input) {
     let bestmatch = null;
     let bestscore = 0;
 
-    for (const entry of chat) {
+    for (const entry of entries) {
         const score = scorer(text, entry.keywords);
         
         if (score > bestscore) {
