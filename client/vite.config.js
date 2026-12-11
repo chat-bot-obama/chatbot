@@ -3,8 +3,10 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-	server: {open: true},
-	resolve: {preserveSymlinks: true}.
-	plugins:[react()],
+	server: {open: true,
+		proxy: {"/api": "http://localhost:3001"},
+	},
+	resolve: {preserveSymlinks: true},
+	plugins: [react()],
 	base: './'
 })

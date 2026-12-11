@@ -1,0 +1,32 @@
+[
+    {
+        "id": "0", "question" : "What is my full legal name?"
+    },
+    {
+        "id": "1", "question" : "Where did I obtain my Bachelors degree?"
+    },
+    {
+        "id": "2", "question" : "What is my wife's name?"
+    },
+    {
+        "id": "3", "question" : "Which state was I born in?"
+    },
+    {
+        "id": "4", "question" : "Other than the US, which country did I grow up in?"
+    },
+    {
+        "id": "5", "question" : "How old was I when my father died?"
+    },
+    {
+        "id": "6", "question" : "Which political party did I represent as President of the United States?"
+    },
+    {
+        "id": "7", "question" : "When was I awarded a Nobel Peace Prize?"
+    },
+    {
+        "id": "8", "question" : "Where did I obtain my masters degree?"
+    },
+    {
+        "id": "9", "question" : "In which state can you find the Barack Obama Presidential Center?"
+    }
+]
