@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import {fileURLToPath} from "node:url"
 import chat from "../db/chat/chat.json" with { type:"json" };
 import { answer } from "../features/chat/score_matcher.js";
 import quizRoute from "./routes/quizRoute.js";
@@ -10,7 +11,11 @@ app.use(express.json());
 app.use("/api/quiz", quizRoute);
 
 app.get("/api/chat/intro", (req, res) => {
-    res.sendFile('intro.json', { root: "../db/chat"});
+    const introPath = fileURLToPath(
+        new URL("../db/chat/intro.json", import.meta.url)
+    );
+
+    res.sendFile(introPath)
 });
 
 app.post("/api/chat", (req, res) => {
@@ -20,7 +25,8 @@ app.post("/api/chat", (req, res) => {
         return res.status(400).json({ error: "Input must be a non empty string."});
     }
 
-    res.json({ reply: answer(message)});
+    const result = answer(message);
+    res.json(result);
 })
 
 app.listen(3001);

@@ -13,7 +13,7 @@ function scorer(text, keywords) {
     let scores = 0;
     
     for (const keyword of keywords) {
-        if (text.includes(` ${keyword}`)) {
+        if (text.includes(` ${keyword} `)) {
             const wordCount  = keyword.split(" ").length;
             scores = scores + wordCount * 2 - 1;
         }
@@ -22,7 +22,7 @@ function scorer(text, keywords) {
 }
 
 export function answer(input) {
-    const text = normalizer(input);
+    const text = ` ${normalizer(input)} `;
     let bestmatch = null;
     let bestscore = 0;
 
@@ -35,5 +35,17 @@ export function answer(input) {
         }
     }
 
-    return bestmatch ? bestmatch.message : NoAnswerFound;
+    // returns the answer and source
+
+    if (bestmatch){
+        return{
+            reply: bestmatch.message,
+            sources: bestmatch.sources || []
+        };
+    }
+
+    return {
+        reply: NoAnswerFound,
+        sources: []
+    };
 }

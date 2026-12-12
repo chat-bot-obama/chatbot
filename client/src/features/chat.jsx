@@ -5,6 +5,7 @@ export default function ChatBot() {
     const [intro, setIntro] = useState([]);
     const [userInput, setUserInput] = useState("");
     const [advance, setAdvance] = useState(1);
+    const [userName, SetUserName] = useState("");
 
     useEffect(() => {
      fetch("/api/chat/intro")
@@ -26,6 +27,16 @@ export default function ChatBot() {
         const text = userInput.trim();
         if (!text) return;
 
+        //Used to input username
+        if (!userName) {
+            SetUserName(text);
+            setMessages((i) =>[...i, {from: "user", text: text}, {from: "bot", text: intro[advance].message}]);
+            setAdvance(advance + 1);
+            setUserInput("");
+            return;
+        }
+
+
         setMessages((i) => [...i, { from: "user", text: userInput}]);
 
         fetch("/api/chat", {
@@ -35,7 +46,7 @@ export default function ChatBot() {
         })
             .then((res) => res.json())
             .then((data) => {
-                setMessages((i) => [...i, { from: "bot", text: data.reply }]);
+                setMessages((i) => [...i, { from: "bot", text: data.reply, sources: data.sources || [] }]);
             });
 
         setUserInput("");
@@ -47,6 +58,20 @@ export default function ChatBot() {
                 {messages.map((msg, i) => (
                     <p key={i}>
                         <strong>{msg.from === "bot" ? "Obama" : "you"}:</strong>{" "}{msg.text}
+                        {msg.from === "bot" && msg.sources?.length > 0 && (
+                            <>
+                                <br />
+                                <strong>Sources:</strong>{" "}
+                                {msg.sources.map((source, index) => (
+                                    <span key={index}>
+                                        <a href={source.url} target="_blank" rel="noopener noreferrer">
+                                            {source.title}
+                                        </a>
+                                        {index < msg.sources.length - 1 && " | "}
+                                    </span>
+                                ))}
+                            </>
+                        )}
                     </p>
                 ))}
             </div>
