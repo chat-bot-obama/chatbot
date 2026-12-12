@@ -10,7 +10,7 @@ app.use(express.json());
 app.use("/api/quiz", quizRoute);
 
 app.get("/api/chat/intro", (req, res) => {
-    res.sendFile('intro.json', { root: "db/chat"});
+    res.sendFile('intro.json', { root: "../db/chat"});
 });
 
 app.post("/api/chat", (req, res) => {
