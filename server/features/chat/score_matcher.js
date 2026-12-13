@@ -35,12 +35,11 @@ export function answer(input) {
         }
     }
 
-    // returns the answer and source
-
     if (bestmatch){
         return{
             reply: bestmatch.message,
-            sources: bestmatch.sources || []
+            sources: bestmatch.sources || [],
+            image: bestmatch.image || null
         };
     }
 

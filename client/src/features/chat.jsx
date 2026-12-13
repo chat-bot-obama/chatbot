@@ -46,7 +46,7 @@ export default function ChatBot() {
         })
             .then((res) => res.json())
             .then((data) => {
-                setMessages((i) => [...i, { from: "bot", text: data.reply, sources: data.sources || [] }]);
+                setMessages((i) => [...i, { from: "bot", text: data.reply, sources: data.sources || [], image: data.image }]);
             });
 
         setUserInput("");
@@ -58,6 +58,12 @@ export default function ChatBot() {
                 {messages.map((msg, i) => (
                     <p key={i}>
                         <strong>{msg.from === "bot" ? "Obama" : "you"}:</strong>{" "}{msg.text}
+                        {msg.from === "bot" && msg.image && (
+                            <>
+                                <br />
+                                <img src={msg.image} alt="" style={{ maxWidth: "300px" }} />
+                            </>
+                        )}
                         {msg.from === "bot" && msg.sources?.length > 0 && (
                             <>
                                 <br />
