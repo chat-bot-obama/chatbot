@@ -3,6 +3,6 @@
         "id": 0, "message":"Hello, my name is Barack Obama. What's your name?"
     },
     {
-        "id": 1, "message":"Nice to meet you!"
+        "id": 1, "message":"Nice to meet you, {name}! What would you like to talk about? Pick a topic below or type your own question."
     }
 ]
