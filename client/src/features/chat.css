@@ -1,0 +1,351 @@
+/* Chat card on the home page (v2 Figma: Home / Chat) */
+
+.chat-card {
+    display: flex;
+    flex-direction: column;
+    height: 700px;
+    max-height: calc(100svh - 120px);
+    min-height: 560px;
+    background: var(--white);
+    border: 1px solid var(--lines);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+/* ---------- Header ---------- */
+
+.chat-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 96px;
+    padding: 18px 24px 18px 112px;
+    background: var(--navy);
+    border-bottom: 3px solid var(--red);
+    border-radius: var(--radius-card) var(--radius-card) 0 0;
+    color: var(--white);
+}
+
+.chat-photo {
+    position: absolute;
+    left: 18px;
+    top: -28px;
+    margin: 0;
+    padding: 6px 6px 4px;
+    background: var(--white);
+    border-radius: var(--radius-photo);
+    box-shadow: 0 6px 16px rgba(18, 40, 76, 0.22);
+    transform: rotate(-3deg);
+}
+
+.chat-photo img {
+    display: block;
+    width: 74px;
+    height: 88px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: var(--radius-photo);
+}
+
+.chat-photo figcaption {
+    margin-top: 3px;
+    font-family: var(--serif);
+    font-size: 10px;
+    font-style: italic;
+    text-align: center;
+    color: var(--text);
+}
+
+.chat-header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.chat-header h2 {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.chat-header p {
+    margin-top: 4px;
+    color: #C7D2E5;
+    font-size: 13px;
+}
+
+/* ---------- Messages ---------- */
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 28px 24px 12px;
+    scroll-behavior: smooth;
+}
+
+.chat-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.chat-row-user {
+    align-items: flex-end;
+}
+
+.chat-label {
+    margin: 0 0 6px 2px;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.bubble {
+    max-width: 82%;
+    padding: 12px 16px;
+    border-radius: var(--radius-card);
+    font-size: 15px;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.bubble-bot {
+    background: var(--panel);
+    color: var(--text);
+    border-top-left-radius: 2px;
+}
+
+.bubble-user {
+    background: var(--navy);
+    color: var(--white);
+    border-top-right-radius: 2px;
+}
+
+.bubble-error {
+    background: #FBEAEC;
+    color: var(--red-hover);
+}
+
+.bubble-image {
+    display: block;
+    max-width: 100%;
+    max-height: 220px;
+    margin-top: 12px;
+    border: 4px solid var(--white);
+    border-radius: var(--radius-photo);
+    box-shadow: 0 2px 8px rgba(18, 40, 76, 0.12);
+}
+
+.bubble-sources {
+    margin-top: 10px !important;
+    padding-top: 8px;
+    border-top: 1px solid var(--lines);
+    color: var(--text-muted);
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+.bubble-sources a {
+    color: var(--navy);
+}
+
+.bubble-typing {
+    display: flex;
+    gap: 5px;
+    padding: 16px 18px;
+}
+
+.bubble-typing span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--text-muted);
+    animation: typing 1.1s infinite ease-in-out;
+}
+
+.bubble-typing span:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.bubble-typing span:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes typing {
+    0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
+    30% { opacity: 1; transform: translateY(-3px); }
+}
+
+/* Follow-up questions under Obama's latest answer */
+.suggestions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.suggestion {
+    min-height: 34px;
+    padding: 6px 12px;
+    background: var(--white);
+    border: 1px solid var(--navy);
+    border-radius: var(--radius-control);
+    color: var(--navy);
+    font-size: 13.5px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+}
+
+.suggestion:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* ---------- Topics + input ---------- */
+
+.chat-controls {
+    padding: 16px 24px 24px;
+    border-top: 1px solid var(--lines);
+}
+
+.chat-controls-label {
+    color: var(--text-muted);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 16px;
+}
+
+.topic {
+    min-height: 34px;
+    padding: 0 14px;
+    background: var(--white);
+    border: 1px solid var(--lines);
+    border-radius: var(--radius-control);
+    color: var(--text-grey);
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.topic:hover {
+    border-color: var(--navy);
+    color: var(--navy);
+}
+
+.topic-active,
+.topic-active:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.chat-form {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-form input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 15px;
+    background: var(--white);
+    border: 1px solid var(--lines);
+    border-radius: var(--radius-control);
+    color: var(--text);
+    font-size: 15px;
+}
+
+.chat-form input::placeholder {
+    color: var(--text-muted);
+}
+
+.chat-form input:focus {
+    outline: none;
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(18, 40, 76, 0.12);
+}
+
+.chat-form .button {
+    min-width: 80px;
+    height: 48px;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+    .chat-card {
+        height: calc(100svh - 190px);
+        min-height: 440px;
+        max-height: none;
+    }
+
+    .chat-header {
+        min-height: 64px;
+        padding: 12px 12px 12px 70px;
+        gap: 10px;
+    }
+
+    .chat-photo {
+        left: 10px;
+        top: 10px;
+        padding: 3px;
+        transform: none;
+    }
+
+    .chat-photo img {
+        width: 44px;
+        height: 50px;
+    }
+
+    .chat-photo figcaption {
+        display: none;
+    }
+
+    .chat-header h2 {
+        font-size: 16px;
+    }
+
+    .chat-header p {
+        font-size: 11px;
+    }
+
+    .chat-messages {
+        padding: 16px 14px 8px;
+    }
+
+    .bubble {
+        max-width: 92%;
+        font-size: 14px;
+    }
+
+    .chat-controls {
+        padding: 12px 14px 14px;
+    }
+
+    .topics {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin: 8px -14px 12px;
+        padding: 0 14px;
+        scrollbar-width: none;
+    }
+
+    .topic {
+        flex: none;
+    }
+
+    .chat-form .button {
+        min-width: 64px;
+    }
+}
