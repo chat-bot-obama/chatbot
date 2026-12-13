@@ -39,7 +39,8 @@ export function answer(input) {
         return{
             reply: bestmatch.message,
             sources: bestmatch.sources || [],
-            image: bestmatch.image || null
+            image: bestmatch.image || null,
+            imageAlt: bestmatch.imageAlt || null
         };
     }
 
