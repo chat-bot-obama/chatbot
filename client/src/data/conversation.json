@@ -1,0 +1,62 @@
+{
+    "topics": [
+        {
+            "id": "early-life",
+            "label": "Early life",
+            "questions": [
+                "Where were you born?",
+                "Where did you grow up?",
+                "How did your parents meet?",
+                "Who raised you?"
+            ]
+        },
+        {
+            "id": "education",
+            "label": "Education",
+            "questions": [
+                "Where did you go to high school?",
+                "Where did you go to university?",
+                "What did you do before politics?"
+            ]
+        },
+        {
+            "id": "presidency",
+            "label": "Presidency",
+            "questions": [
+                "Who did you run against?",
+                "Who was your vice president?",
+                "What was the first law you signed?",
+                "What did you do about healthcare?",
+                "What did you achieve as president?"
+            ]
+        },
+        {
+            "id": "family",
+            "label": "Family",
+            "questions": [
+                "What is your full name?",
+                "Who was your father?",
+                "Tell me about your wife",
+                "Do you have kids?"
+            ]
+        },
+        {
+            "id": "legacy",
+            "label": "Legacy",
+            "questions": [
+                "Did you win a Nobel Prize?",
+                "What books have you written?",
+                "What did you do about terrorism?",
+                "Which political party are you in?"
+            ]
+        }
+    ],
+    "timeline": [
+        { "year": "1961", "label": "Born in Honolulu", "question": "Where were you born?" },
+        { "year": "1967", "label": "Moves to Jakarta", "question": "Where did you grow up?" },
+        { "year": "1979", "label": "Graduates from Punahou", "question": "Where did you go to high school?" },
+        { "year": "1992", "label": "Marries Michelle", "question": "Tell me about your wife" },
+        { "year": "2009", "label": "Becomes President", "question": "What was the first law you signed?", "highlight": true },
+        { "year": "2010", "label": "Affordable Care Act", "question": "What did you do about healthcare?" }
+    ]
+}
