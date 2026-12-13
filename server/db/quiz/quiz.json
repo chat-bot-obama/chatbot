@@ -1,32 +1,122 @@
 [
     {
-        "id": "0", "question" : "What is my full legal name?"
+        "id": "0",
+        "question" : "What is my full legal name?",
+        "options":[
+            "Barack Obama Sr",
+            "Barack Hussein Obama II",
+            "Baraka Hussein Obama",
+            "Barack Obama Jr"
+        ],
+        "correctAnswer": "Barack Hussein Obama II",
+        "explanation": "My full name, Barack Hussien Obama II, was from my father, Barack Hussien Obama."
     },
     {
-        "id": "1", "question" : "Where did I obtain my Bachelors degree?"
+        "id": "1",
+        "question" : "Where did I obtain my Bachelors degree?",
+        "options": [
+            "Occidental College",
+            "Harvard Law School",
+            "Columbia University",
+            "Yale University"
+        ],
+        "correctAnswer": "Columbia University",
+        "explanation": "I got my Bachelors Degree with a major in Political Science at Columbia University. Before that I transfered from Occidental College."
     },
     {
-        "id": "2", "question" : "What is my wife's name?"
+        "id": "2",
+        "question" : "What is my wife's name?",
+        "options": [
+            "Michelle Obama",
+            "Maya Soetoro-Ng",
+            "Hillary Clinton",
+            "Ann Dunham"
+        ],
+        "correctAnswer": "Michelle Obama",
+        "explanation" : "My wife's name is Michelle Obama, we got married in 1992."
     },
     {
-        "id": "3", "question" : "Which state was I born in?"
+        "id": "3",
+        "question": "Which state was I born in?",
+        "options": [
+            "Illinois",
+            "New York",
+            "Hawaii",
+            "California"
+        ],
+        "correctAnswer": "Hawaii",
+        "explanation": "I was born in Honolulu, Hawaii, on August 4, 1961."
     },
     {
-        "id": "4", "question" : "Other than the US, which country did I grow up in?"
+        "id": "4",
+        "question": "Other than the US, which country did I grow up in?",
+        "options": [
+            "Kenya",
+            "Indonesia",
+            "Canada",
+            "Australia"
+        ],
+        "correctAnswer": "Indonesia",
+        "explanation": "I lived in Indonesia with my mother and stepfather from 1967 until 1971, when I returned to Hawaii."
     },
     {
-        "id": "5", "question" : "How old was I when my father died?"
+        "id": "5",
+        "question": "How old was I when my father died?",
+        "options": [
+            "12",
+            "18",
+            "21",
+            "25"
+        ],
+        "correctAnswer": "21",
+        "explanation": "My father, Barack Obama Sr., died in 1982. I was born in August 1961, so I was 21 years old."
     },
     {
-        "id": "6", "question" : "Which political party did I represent as President of the United States?"
+        "id": "6",
+        "question": "Which political party did I represent as President of the United States?",
+        "options": [
+            "Republican Party",
+            "Democratic Party",
+            "Green Party",
+            "Libertarian Party"
+        ],
+        "correctAnswer": "Democratic Party",
+        "explanation": "I was elected President as a member of the Democratic Party."
     },
     {
-        "id": "7", "question" : "When was I awarded a Nobel Peace Prize?"
+        "id": "7",
+        "question": "In which year was I awarded the Nobel Peace Prize?",
+        "options": [
+            "2007",
+            "2008",
+            "2009",
+            "2010"
+        ],
+        "correctAnswer": "2009",
+        "explanation": "I was awarded the 2009 Nobel Peace Prize for my efforts to strengthen international diplomacy and cooperation between peoples."
     },
     {
-        "id": "8", "question" : "Where did I obtain my masters degree?"
+        "id": "8",
+        "question": "Where did I obtain my law degree?",
+        "options": [
+            "Yale Law School",
+            "Columbia Law School",
+            "Harvard Law School",
+            "Stanford Law School"
+        ],
+        "correctAnswer": "Harvard Law School",
+        "explanation": "I attended Harvard Law School and received my Juris Doctor degree in 1991. This was a law degree, not a master's degree."
     },
     {
-        "id": "9", "question" : "In which state can you find the Barack Obama Presidential Center?"
+        "id": "9",
+        "question": "In which state can you find the Barack Obama Presidential Center?",
+        "options": [
+            "Hawaii",
+            "New York",
+            "Illinois",
+            "Massachusetts"
+        ],
+        "correctAnswer": "Illinois",
+        "explanation": "The Barack Obama Presidential Center is located in Chicago, Illinois."
     }
 ]

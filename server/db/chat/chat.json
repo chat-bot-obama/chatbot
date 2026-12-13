@@ -1,117 +1,624 @@
 [
     {
         "id": 1,
-        "keywords": ["go to school", "college", "university", "degree", "degrees", "harvard", "columbia", "studied", "education"],
-        "message": "I received degrees from Harvard University and Columbia University. At the undergraduate level I studied political science with a specialty interest in international relations and English literature. At Harvard I studied Law and graduated with a Juris Doctor."
+        "keywords": [
+            "go to school",
+            "college",
+            "university",
+            "degree",
+            "degrees",
+            "harvard",
+            "columbia",
+            "studied",
+            "education",
+            "where did you study",
+            "what did you study",
+            "undergraduate degree",
+            "law degree"
+        ],
+        "message": "I received degrees from Harvard University and Columbia University. At the undergraduate level I studied political science with a specialty interest in international relations and English literature. At Harvard I studied Law and graduated with a Juris Doctor.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            },
+            {
+                "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
+            }
+        ]
     },
     {
         "id": 2,
-        "keywords": ["award", "awards", "nobel", "prize", "honour", "honor", "honorary", "win", "won", "receive", "received"],
-        "message": "I have many honorary degrees from universities across the globe. On the 9th of October, 2009, I was awarded the Nobel Peace Prize for \"extraordinary efforts to strengthen international diplomacy and cooperation between peoples.\" Since leaving office in 2017 I have received many other awards as well, such as the 2022 Outstanding Short Form Program award for the animated musical \"We the People (2021).\""
+        "keywords": [
+            "award",
+            "awards",
+            "nobel",
+            "nobel peace prize",
+            "nobel prize",
+            "prize",
+            "honour",
+            "honor",
+            "honorary",
+            "awarded",
+            "receive",
+            "received",
+            "honorary degree"
+        ],
+        "message": "I have many honorary degrees from universities across the globe. On the 9th of October, 2009, I was awarded the Nobel Peace Prize for \"extraordinary efforts to strengthen international diplomacy and cooperation between peoples.\" Since leaving office in 2017 I have received many other awards as well, such as the 2022 Outstanding Short Form Program award for the animated musical \"We the People (2021).\"",
+        "sources": [
+            {
+                "title": "The Nobel Peace Prize 2009 – Barack H. Obama",
+                "url": "https://www.nobelpeaceprize.org/laureates/2009"
+            }
+        ]
     },
     {
         "id": 3,
-        "keywords": ["born", "birthplace", "hawaii", "honolulu", "were you born"],
-        "message": "I was born on the 4th of August, 1961, in Hawaii! I was born on the main island called Honolulu and lived there as a child."
+        "keywords": [
+            "birthplace",
+            "honolulu",
+            "oahu",
+            "oʻahu",
+            "born in hawaii",
+            "where were you born",
+            "what is your birthplace"
+        ],
+        "message": "I was born on the 4th of August, 1961, in Honolulu, Hawaii, on the island of Oʻahu.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            },
+            {
+                "title": "Obama Presidential Library Timeline",
+                "url": "https://www.obamalibrary.gov/timeline"
+            }
+        ]
     },
     {
         "id": 4,
-        "keywords": ["full name", "legal name", "real name", "middle name", "name", "whats your name"],
-        "message": "My real name is Barack Hussein Obama II. This name is derived from my father, Baraka Hussein Obama."
+        "keywords": [
+            "full name",
+            "legal name",
+            "real name",
+            "middle name",
+            "name",
+            "whats your name"
+        ],
+        "message": "My real name is Barack Hussein Obama II. This name is derived from my father, Baraka Hussein Obama.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            }
+        ]
     },
     {
         "id": 5,
-        "keywords": ["birthday", "birth day", "date of birth", "how old", "age"],
-        "message": "My birthday is the 4th of August, I was born in 1961."
+        "keywords": [
+            "birthday",
+            "birth day",
+            "date of birth",
+            "how old",
+            "age"
+        ],
+        "message": "My birthday is the 4th of August, I was born in 1961.",
+        "sources": [
+            {
+                "title": "Obama Presidential Library Timeline",
+                "url": "https://www.obamalibrary.gov/timeline"
+            }
+        ]
     },
     {
         "id": 6,
-        "keywords": ["parents meet", "did your parents", "how did your parents", "met", "meet"],
-        "message": "My parents met whilst studying at the University of Hawaii. They were taking a Russian language class together in 1960."
+        "keywords": [
+            "parents meet",
+            "did your parents meet",
+            "how did your parents meet",
+            "where did your parents meet",
+            "parents first met"
+        ],
+        "message": "My parents met whilst studying at the University of Hawaii. They were taking a Russian language class together in 1960.",
+        "sources": [
+            {
+                "title": "Barack Obama: Life Before the Presidency – Miller Center",
+                "url": "https://millercenter.org/president/obama/life-before-the-presidency"
+            }
+        ]
     },
     {
         "id": 7,
-        "keywords": ["grow up", "grew up", "raised", "childhood", "indonesia", "jakarta", "stepfather", "step father"],
-        "message": "For the first few years of my life I grew up in Hawaii though my parents split up in 1964. My mother, Ann Dunham, soon remarried to my step-father, an Indonesian man called Lolo Soetoro. This resulted in me being raised in Jakarta for a few years and I was even fluent in Indonesian."
+        "keywords": [
+            "grow up",
+            "grew up",
+            "raised",
+            "childhood",
+            "indonesia",
+            "jakarta",
+            "stepfather",
+            "step father",
+            "life like",
+            "growing up",
+            "what was life like",
+            "life growing up"
+        ],
+        "message": "For the first few years of my life I grew up in Hawaii though my parents split up in 1964. My mother, Ann Dunham, soon remarried to my step-father, an Indonesian man called Lolo Soetoro. This resulted in me being raised in Jakarta for a few years and I was even fluent in Indonesian.",
+        "sources": [
+            {
+                "title": "Barack Obama: Life Before the Presidency – Miller Center",
+                "url": "https://millercenter.org/president/obama/life-before-the-presidency"
+            },
+            {
+                "title": "Obama Presidential Library Timeline",
+                "url": "https://www.obamalibrary.gov/timeline"
+            }
+        ]
     },
     {
         "id": 8,
-        "keywords": ["dad", "dads", "father", "fathers", "your father", "your dad", "mum", "mom", "mother"],
-        "message": "My father is a Kenyan called Barack Obama Sr, however he was born Baraka Hussein Obama. My step-father was called Lolo Soetoro."
+        "keywords": [
+            "dad",
+            "dads",
+            "father",
+            "fathers",
+            "your father",
+            "your dad",
+            "mum",
+            "mom",
+            "mother",
+            "your mother",
+            "your mum",
+            "your mom",
+            "ann dunham",
+            "barack obama sr",
+            "lolo soetoro"
+        ],
+        "message": "My mother was Ann Dunham, and my father was Barack Obama Sr, who was Kenyan. My step-father was called Lolo Soetoro.",
+        "sources": [
+            {
+                "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
+            },
+            {
+                "title": "Barack Obama: Life Before the Presidency – Miller Center",
+                "url": "https://millercenter.org/president/obama/life-before-the-presidency"
+            }
+        ]
     },
     {
         "id": 9,
-        "keywords": ["return to", "moved back", "come back", "came back", "grandparents", "grandparent"],
-        "message": "After leaving Indonesia as a child, I returned to Hawaii where I lived with my maternal grandparents. They played a large part in raising me."
+        "keywords": [
+            "return to",
+            "moved back",
+            "come back",
+            "came back",
+            "grandparents",
+            "grandparent",
+            "returned to hawaii",
+            "who raised you",
+            "raised you",
+            "maternal grandparents",
+            "who did you live with"
+        ],
+        "message": "After leaving Indonesia as a child, I returned to Hawaii where I lived with my maternal grandparents. They played a large part in raising me.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            },
+            {
+                "title": "Obama Presidential Library Timeline",
+                "url": "https://www.obamalibrary.gov/timeline"
+            }
+        ]
     },
     {
         "id": 10,
-        "keywords": ["high school", "highschool", "punahou", "prep", "preparatory", "graduate", "graduated", "basketball"],
-        "message": "I attended the Punahou Private Preparatory School in Honolulu, Hawaii and graduated from it in 1979. During my time as a student I also played basketball on the school's varsity team."
+        "keywords": [
+            "high school",
+            "highschool",
+            "punahou",
+            "prep",
+            "preparatory",
+            "graduate",
+            "graduated",
+            "basketball",
+            "school",
+            "attend",
+            "attended",
+            "student",
+            "sports",
+            "played sports",
+            "school sports",
+            "varsity team"
+        ],
+        "message": "I attended the Punahou Private Preparatory School in Honolulu, Hawaii and graduated from it in 1979. During my time as a student I also played basketball on the school's varsity team.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            },
+            {
+                "title": "Barack Obama: Life Before the Presidency – Miller Center",
+                "url": "https://millercenter.org/president/obama/life-before-the-presidency"
+            }
+        ]
     },
     {
         "id": 11,
-        "keywords": ["before becoming president", "before politics", "job", "jobs", "work", "worked", "career", "occupation"],
-        "message": "Before I got involved in politics I was a community organiser in Chicago. After graduation I worked for a year or so at the Business International Corporation as a financial researcher and writer, and I also worked for the New York Public Interest Research Group as a project coordinator."
+        "keywords": [
+            "before becoming president",
+            "before politics",
+            "job",
+            "jobs",
+            "work",
+            "worked",
+            "career",
+            "occupation",
+            "what did you do before politics",
+            "what was your job",
+            "financial researcher",
+            "project coordinator"
+        ],
+        "message": "Before I got involved in politics I was a community organiser in Chicago. After graduation I worked for a year or so at the Business International Corporation as a financial researcher and writer, and I also worked for the New York Public Interest Research Group as a project coordinator.",
+        "sources": [
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            },
+            {
+                "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
+            }
+        ]
     },
     {
         "id": 12,
-        "keywords": ["community organiser", "community organizer", "organiser", "organizer", "chicago", "developing communities"],
-        "message": "I was a community organiser for the Developing Communities Project, a faith-based community organisation of eight Catholic parishes in the South Side of Chicago. My responsibilities involved setting up job training, college preparatory tutoring, and organising tenant rights."
+        "keywords": [
+            "community organiser",
+            "community organizer",
+            "developing communities",
+            "community organising",
+            "community organizing",
+            "tenant rights",
+            "developing communities project"
+        ],
+        "message": "I was a community organiser for the Developing Communities Project, a faith-based community organisation of eight Catholic parishes in the South Side of Chicago. My responsibilities involved setting up job training, college preparatory tutoring, and organising tenant rights.",
+        "sources": [
+            {
+                "title": "The Obamas – Obama Foundation",
+                "url": "https://www.obama.org/about/the-obamas"
+            },
+            {
+                "title": "President Barack Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/president-barack-obama"
+            }
+        ]
     },
     {
         "id": 13,
-        "keywords": ["wife", "michelle", "spouse", "married to", "are you married", "your wife"],
-        "message": "My wife is Michelle LaVaughn Robinson Obama and I married her in 1992. She was born and raised in the South Side of Chicago. She studied Sociology and African-American studies at Princeton University, and then Law at Harvard University, where she graduated with a Juris Doctor like myself."
+        "keywords": [
+            "wife",
+            "michelle",
+            "spouse",
+            "married to",
+            "are you married",
+            "your wife",
+            "who is your wife",
+            "who did you marry",
+            "tell me about michelle",
+            "who is your spouse"
+        ],
+        "message": "My wife is Michelle LaVaughn Robinson Obama and I married her in 1992. She was born and raised in the South Side of Chicago. She studied Sociology and African-American studies at Princeton University, and then Law at Harvard University, where she graduated with a Juris Doctor like myself.",
+        "sources": [
+            {
+                "title": "First Lady Michelle Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/first-lady-michelle-obama"
+            },
+            {
+                "title": "Michelle Obama – White House Historical Association",
+                "url": "https://www.whitehousehistory.org/bios/michelle-obama"
+            }
+        ]
     },
     {
         "id": 14,
-        "keywords": ["children", "kids", "child", "sons", "daughters", "daughter", "malia", "natasha", "sasha", "how many kids"],
-        "message": "I have two wonderful daughters called Malia Ann, born in 1998, and Natasha, born in 2001. I have no sons, and my wife suffered a miscarriage in 1992."
+        "keywords": [
+            "children",
+            "kids",
+            "child",
+            "sons",
+            "daughters",
+            "daughter",
+            "malia",
+            "natasha",
+            "sasha",
+            "how many kids",
+            "how many children",
+            "your daughters"
+        ],
+        "message": "I have two daughters: Malia Ann, born in 1998, and Natasha, born in 2001. Natasha is also known as Sasha.",
+        "sources": [
+            {
+                "title": "First Lady Michelle Obama – Barack Obama Presidential Library",
+                "url": "https://www.obamalibrary.gov/obamas/first-lady-michelle-obama"
+            },
+            {
+                "title": "Barack Obama: Family Life – Miller Center",
+                "url": "https://prod.millercenter.org/president/obama/family-life"
+            }
+        ]
     },
     {
         "id": 15,
-        "keywords": ["propose", "proposed", "engaged", "engagement", "wedding", "marry", "marriage", "when did you marry", "when did you get married"],
-        "message": "I became engaged to Michelle in 1991, before we had children, and we married on the 3rd of October, 1992. Our wedding took place at the Trinity United Church of Christ in Chicago."
+        "keywords": [
+            "propose",
+            "proposed",
+            "engaged",
+            "engagement",
+            "wedding",
+            "marry",
+            "marriage",
+            "when did you marry",
+            "when did you get married",
+            "wedding date",
+            "date of your wedding",
+            "when did you marry michelle"
+        ],
+        "message": "I became engaged to Michelle in 1991, before we had children, and we married on the 3rd of October, 1992. Our wedding took place at the Trinity United Church of Christ in Chicago.",
+        "sources": [
+            {
+                "title": "The Obamas: Chicago – Where It Began",
+                "url": "https://www.obama.org/about/administration/chicago-where-it-began/"
+            },
+            {
+                "title": "Barack Obama: Family Life – Miller Center",
+                "url": "https://prod.millercenter.org/president/obama/family-life"
+            }
+        ]
     },
     {
         "id": 16,
-        "keywords": ["party", "political party", "democrats", "democratic", "republicans", "republican", "democrat"],
-        "message": "During my tenure as the 44th President of the United States I represented the Democratic Party."
+        "keywords": [
+            "political party",
+            "political parties",
+            "democrats",
+            "democratic",
+            "republicans",
+            "republican",
+            "democrat"
+        ],
+        "message": "During my tenure as the 44th President of the United States I represented the Democratic Party.",
+        "sources": [
+            {
+                "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
+            }
+        ]
     },
     {
         "id": 17,
-        "keywords": ["first bill", "first law", "executive order", "bill", "signed", "passed", "lilly ledbetter", "ledbetter", "act"],
-        "message": "The first bill that I signed into law was the Lilly Ledbetter Fair Pay Act of 2009. It relaxed the statute of limitations for equal-pay lawsuits by resetting the clock every time a worker received a new pay cheque, giving employees a bigger opportunity to fight unequal pay."
+        "keywords": [
+            "first bill",
+            "first law",
+            "first legislation",
+            "first bill signed",
+            "first bill signed into law",
+            "first law you signed",
+            "lilly ledbetter",
+            "lilly ledbetter fair pay act",
+            "ledbetter",
+            "fair pay act",
+            "equal pay legislation",
+            "what legislation did you introduce first"
+        ],
+        "message": "The first bill that I signed into law was the Lilly Ledbetter Fair Pay Act of 2009. It relaxed the statute of limitations for equal-pay lawsuits by resetting the clock every time a worker received a new pay cheque, giving employees a bigger opportunity to fight unequal pay.",
+        "sources": [
+            {
+                "title": "President Obama Signs the Lilly Ledbetter Fair Pay Act – The White House Archives",
+                "url": "https://obamawhitehouse.archives.gov/node/4308/"
+            },
+            {
+                "title": "From the Archives: President Obama Signs the Lilly Ledbetter Fair Pay Act",
+                "url": "https://obamawhitehouse.archives.gov/blog/2012/01/30/archives-president-obama-signs-lilly-ledbetter-fair-pay-act"
+            }
+        ]
     },
     {
         "id": 18,
-        "keywords": ["running mate", "vice president", "biden", "joe biden"],
-        "message": "When I ran for President of the United States in the 2008 presidential election I selected Joe Biden as my running mate. He served as the 47th Vice President of the United States of America from the 20th of January 2009 until the 20th of January 2017."
+        "keywords": [
+            "running mate",
+            "vice president",
+            "biden",
+            "joe biden",
+            "who did you choose to run alongside you",
+            "who ran alongside you",
+            "who was your running mate"
+        ],
+        "message": "When I ran for President of the United States in the 2008 presidential election I selected Joe Biden as my running mate. He served as the 47th Vice President of the United States of America from the 20th of January 2009 until the 20th of January 2017.",
+        "sources": [
+            {
+                "title": "Barack Obama – Miller Center",
+                "url": "https://millercenter.org/president/obama"
+            },
+            {
+                "title": "Barack Obama – The White House Archives",
+                "url": "https://obamawhitehouse.archives.gov/about/presidents/barackobama"
+            }
+        ]
     },
     {
         "id": 19,
-        "keywords": ["running against", "opponent", "opponents", "mccain", "palin", "romney", "ryan", "election", "elections", "defeat", "defeated"],
-        "message": "When competing in the 2008 presidential election I was running against Republican nominee John McCain and his running mate Sarah Palin. In 2012 I defeated Mitt Romney and his running mate Paul Ryan, leaving me to serve two terms back to back as President of the United States of America."
+        "keywords": [
+            "running against",
+            "run against",
+            "ran against",
+            "opponent",
+            "opponents",
+            "mccain",
+            "john mccain",
+            "palin",
+            "sarah palin",
+            "romney",
+            "mitt romeny",
+            "ryan",
+            "paul ryan",
+            "election",
+            "elections",
+            "2008 election",
+            "defeat",
+            "defeated",
+            "2012 Election",
+            "second election"
+        ],
+        "message": "When competing in the 2008 presidential election I was running against Republican nominee John McCain and his running mate Sarah Palin. In 2012 I defeated Mitt Romney and his running mate Paul Ryan, leaving me to serve two terms back to back as President of the United States of America.",
+        "sources": [
+            {
+                "title": "Barack Obama – Miller Center",
+                "url": "https://millercenter.org/president/obama"
+            },
+            {
+                "title": "Barack Obama – The White House Archives",
+                "url": "https://obamawhitehouse.archives.gov/about/presidents/barackobama"
+            }
+        ]
     },
     {
         "id": 20,
-        "keywords": ["terrorism", "terrorists", "terror", "war", "military", "osama", "bin laden", "laden", "alqaeda", "al", "qaeda", "neptune spear", "intervention"],
-        "message": "In 2011 I ordered and oversaw the military in Operation Neptune Spear, which resulted in the death of Osama Bin Laden, leader of al-Qaeda and the man considered most responsible for the September 11th terror attacks."
+        "keywords": [
+            "terrorism",
+            "terrorists",
+            "terror",
+            "war",
+            "military",
+            "osama",
+            "osama bin laden",
+            "bin laden",
+            "al qaeda",
+            "neptune spear",
+            "operation neptune spear",
+            "intervention"
+        ],
+        "message": "In 2011 I ordered and oversaw the military in Operation Neptune Spear, which resulted in the death of Osama Bin Laden, leader of al-Qaeda and the man considered most responsible for the September 11th terror attacks.",
+        "sources": [
+            {
+                "title": "Remarks by the President on Osama Bin Laden – The White House Archives",
+                "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/2011/05/02/remarks-president-osama-bin-laden"
+            }
+        ]
     },
     {
         "id": 21,
-        "keywords": ["lgbtq", "lgbt", "gay", "same sex", "same", "sex", "gay marriage", "hate crimes", "equality"],
-        "message": "Did you know that I was the first sitting U.S. president to publicly support the legalisation of same-sex marriage? This culminated in 2013 when my administration filed briefs asking the Supreme Court to rule in favour of same-sex couples. Beyond this, I looked to increase protections for victims of hate crimes by signing the Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act."
+        "keywords": [
+            "lgbtq",
+            "lgbt",
+            "gay",
+            "same sex",
+            "gay marriage",
+            "same sex marriage",
+            "marriage equality",
+            "lgbt rights",
+            "hate crimes",
+            "matthew shepard act",
+            "hate crimes prevention act",
+            "same sex couples"
+        ],
+        "message": "Did you know that I was the first sitting U.S. president to publicly support the legalisation of same-sex marriage? This culminated in 2013 when my administration filed briefs asking the Supreme Court to rule in favour of same-sex couples. Beyond this, I looked to increase protections for victims of hate crimes by signing the Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act.",
+        "sources": [
+            {
+                "title": "President Obama Supports Same-Sex Marriage – The White House Archives",
+                "url": "https://obamawhitehouse.archives.gov/blog/2012/05/09/president-obama-supports-same-sex-marriage"
+            },
+            {
+                "title": "The Matthew Shepard and James Byrd, Jr. Hate Crimes Prevention Act of 2009 – U.S. Department of Justice",
+                "url": "https://www.justice.gov/crt/matthew-shepard-and-james-byrd-jr-hate-crimes-prevention-act-2009-0"
+            }
+        ]
     },
     {
         "id": 22,
-        "keywords": ["healthcare", "health care", "health", "obamacare", "obama care", "affordable care act", "aca", "medicaid", "insurance", "reform"],
-        "message": "I ran on a platform to reform healthcare in the United States of America to increase coverage for people even if uninsured, cap the price of insurance premiums, and allow people to retain cover when changing jobs. In March 2010 the Affordable Care Act, also known as ACA or \"ObamaCare,\" was passed to expand Medicaid eligibility and outlaw insurance companies denying coverage and claims based on pre-existing conditions."
+        "keywords": [
+            "healthcare",
+            "health care",
+            "obamacare",
+            "obama care",
+            "affordable care act",
+            "aca",
+            "medicaid",
+            "insurance",
+            "health insurance",
+            "healthcare reform",
+            "reform"
+        ],
+        "message": "I ran on a platform to reform healthcare in the United States of America to increase coverage for people even if uninsured, cap the price of insurance premiums, and allow people to retain cover when changing jobs. In March 2010 the Affordable Care Act, also known as ACA or \"ObamaCare,\" was passed to expand Medicaid eligibility and outlaw insurance companies denying coverage and claims based on pre-existing conditions.",
+        "sources": [
+            {
+                "title": "About the Affordable Care Act – U.S. Department of Health and Human Services",
+                "url": "https://www.hhs.gov/healthcare/about-the-aca/index.html"
+            },
+            {
+                "title": "Read the Affordable Care Act – HealthCare.gov",
+                "url": "https://www.healthcare.gov/where-can-i-read-the-affordable-care-act/"
+            }
+        ]
     },
     {
         "id": 23,
-        "keywords": ["book", "books", "author", "wrote", "written", "writing", "dreams from my father", "audacity of hope", "promised land", "hobbies", "hobby"],
-        "message": "Outside of my political activities I have written a few books, such as \"Dreams from My Father\", \"The Audacity of Hope\", and \"A Promised Land\"."
+        "keywords": [
+            "book",
+            "books",
+            "author",
+            "wrote",
+            "written",
+            "writing",
+            "dreams from my father",
+            "audacity of hope",
+            "promised land",
+            "hobbies",
+            "hobby",
+            "what books did you write"
+        ],
+        "message": "Outside of my political activities I have written a few books, such as \"Dreams from My Father\", \"The Audacity of Hope\", and \"A Promised Land\".",
+        "sources": [
+            {
+                "title": "Barack Obama’s Dreams from My Father – HISTORY",
+                "url": "https://www.history.com/this-day-in-history/july-18/barack-obamas-dreams-from-my-father-is-published"
+            },
+            {
+                "title": "Obama Presidential Library Timeline",
+                "url": "https://www.obamalibrary.gov/timeline"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "keywords":[
+            "what did you accomplish during your time in office",
+            "what did you achieve as president",
+            "what were your achievements",
+            "what were your biggest achievements",
+            "what did you accomplish as president",
+            "what are you most proud of",
+            "what did you do as president",
+            "major achievements",
+            "presidential achievements",
+            "your time as president",
+            "your presidency"
+        ],
+        "message": "Some of the major actions during my presidency included signing the Affordable Care Act to expand access to health insurance, introducing the American Recovery and Reinvestment Act in response to the financial crisis, signing legislation to reform the financial sector, ending the military's Don't Ask, Don't Tell policy, and helping secure the Paris climate agreement. These policies had different impacts and were subject to political debate, but they were significant parts of my administration's record.",
+        "sources": [
+            {
+                "title": "Barack Obama: Impact and Legacy – Miller Center",
+                "url": "https://millercenter.org/president/obama/impact-and-legacy"
+            },
+            {
+                "title":"Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
+            }
+        ]
+
     }
+
 ]
