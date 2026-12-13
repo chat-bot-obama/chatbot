@@ -17,6 +17,7 @@
             "law degree"
         ],
         "message": "I received degrees from Harvard University and Columbia University. At the undergraduate level I studied political science with a specialty interest in international relations and English literature. At Harvard I studied Law and graduated with a Juris Doctor.",
+        "image": "/harvard.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -46,6 +47,7 @@
             "honorary degree"
         ],
         "message": "I have many honorary degrees from universities across the globe. On the 9th of October, 2009, I was awarded the Nobel Peace Prize for \"extraordinary efforts to strengthen international diplomacy and cooperation between peoples.\" Since leaving office in 2017 I have received many other awards as well, such as the 2022 Outstanding Short Form Program award for the animated musical \"We the People (2021).\"",
+        "image": "/Nobel_Prize.jpg",
         "sources": [
             {
                 "title": "The Nobel Peace Prize 2009 – Barack H. Obama",
@@ -65,6 +67,7 @@
             "what is your birthplace"
         ],
         "message": "I was born on the 4th of August, 1961, in Honolulu, Hawaii, on the island of Oʻahu.",
+        "image": "/Hawaii_Flag.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -87,6 +90,7 @@
             "whats your name"
         ],
         "message": "My real name is Barack Hussein Obama II. This name is derived from my father, Baraka Hussein Obama.",
+        "image": "/Obama_Father.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -121,6 +125,7 @@
             "parents first met"
         ],
         "message": "My parents met whilst studying at the University of Hawaii. They were taking a Russian language class together in 1960.",
+        "image": "/University_of_Hawaii.jpg",
         "sources": [
             {
                 "title": "Barack Obama: Life Before the Presidency – Miller Center",
@@ -145,6 +150,7 @@
             "life growing up"
         ],
         "message": "For the first few years of my life I grew up in Hawaii though my parents split up in 1964. My mother, Ann Dunham, soon remarried to my step-father, an Indonesian man called Lolo Soetoro. This resulted in me being raised in Jakarta for a few years and I was even fluent in Indonesian.",
+        "image": "/Lolo_Soetoro.jpg",
         "sources": [
             {
                 "title": "Barack Obama: Life Before the Presidency – Miller Center",
@@ -176,6 +182,7 @@
             "lolo soetoro"
         ],
         "message": "My mother was Ann Dunham, and my father was Barack Obama Sr, who was Kenyan. My step-father was called Lolo Soetoro.",
+        "image": "/Obama_Father.jpg",
         "sources": [
             {
                 "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
@@ -203,6 +210,7 @@
             "who did you live with"
         ],
         "message": "After leaving Indonesia as a child, I returned to Hawaii where I lived with my maternal grandparents. They played a large part in raising me.",
+        "image": "/Obama_Grandparents.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -235,6 +243,7 @@
             "varsity team"
         ],
         "message": "I attended the Punahou Private Preparatory School in Honolulu, Hawaii and graduated from it in 1979. During my time as a student I also played basketball on the school's varsity team.",
+        "image": "/Punahou_Highschool.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -263,6 +272,7 @@
             "project coordinator"
         ],
         "message": "Before I got involved in politics I was a community organiser in Chicago. After graduation I worked for a year or so at the Business International Corporation as a financial researcher and writer, and I also worked for the New York Public Interest Research Group as a project coordinator.",
+        "image": "/NYPRIG.jpg",
         "sources": [
             {
                 "title": "President Barack Obama – Barack Obama Presidential Library",
@@ -594,7 +604,7 @@
     },
     {
         "id": 24,
-        "keywords":[
+        "keywords": [
             "what did you accomplish during your time in office",
             "what did you achieve as president",
             "what were your achievements",
@@ -614,11 +624,9 @@
                 "url": "https://millercenter.org/president/obama/impact-and-legacy"
             },
             {
-                "title":"Barack Obama – U.S. House of Representatives: History, Art & Archives",
+                "title": "Barack Obama – U.S. House of Representatives: History, Art & Archives",
                 "url": "https://history.house.gov/People/Listing/O/OBAMA%2C-Barack-%28O000167%29/"
             }
         ]
-
     }
-
 ]
